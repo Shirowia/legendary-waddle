@@ -1,0 +1,58 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# ===========================
+# Jupyter
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Google Colab
+# ===========================
+.sample_data/
+
+# ===========================
+# Hugging Face Models
+# ===========================
+models/
+
+# Training checkpoints
+results/**/checkpoint-*/
+
+# ===========================
+# TensorBoard Logs
+# ===========================
+logs/
+runs/
+
+# ===========================
+# Python packaging
+# ===========================
+*.egg-info/
+build/
+dist/
+
+# ===========================
+# Operating System Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
