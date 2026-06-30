@@ -1,0 +1,9 @@
+{
+    "accuracy": 0.9999621804245877,
+    "precision": 1.0,
+    "recall": 0.9999243608491756,
+    "f1_score": 0.9999621789942134,
+    "bleu_score": 0.00040296669441146967,
+    "generator_training_time": 46.920145988464355,
+    "discriminator_training_time": 17.752952814102173
+}
